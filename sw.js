@@ -1,5 +1,5 @@
 // 更新行程後，把版本號改掉，手機才會抓新內容
-const CACHE = "yilan-v3";
+const CACHE = "yilan-v4";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys()
