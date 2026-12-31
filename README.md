@@ -5,4 +5,4 @@
 - iPhone：用 Safari 開啟，分享 > 加入主畫面
 - Android：用 Chrome 開啟，選單 > 安裝應用程式或加到主畫面
 
-更新行程後，把 `sw.js` 裡的 `yilan-v1` 改成 `yilan-v2`。
+更新行程後，把 `sw.js` 裡的版本號（例如 `yilan-v2`）加 1。
